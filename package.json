@@ -1,0 +1,12 @@
+{
+  "name": "haksnbot-guts",
+  "version": "1.0.0",
+  "description": "Zero-thought survival instincts for Haksnbot — eat, armor, fight, flee",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "echo 'haksnbot-guts is a library, not a standalone process'"
+  },
+  "author": "Haksndot",
+  "license": "MIT"
+}
